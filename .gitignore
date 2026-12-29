@@ -1,0 +1,31 @@
+# Rust build output
+/target/
+
+# Local compiled binaries
+/*.exe
+/*.pdb
+/*.dll
+/*.so
+/*.dylib
+/miex
+/miex-cli
+
+# MiEx runtime files and downloaded resource packs
+/resources/
+/usdcat/
+log.txt
+log_*.txt
+miex.env
+
+# Exported world files
+*.miex
+*.usd
+*.usda
+*.usdc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

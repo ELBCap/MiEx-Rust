@@ -1,0 +1,989 @@
+class AbstractBannerBlock BaseEntityBlock
+class AbstractCandleBlock Block
+class AbstractCauldronBlock Block
+class AbstractChestBlock BaseEntityBlock
+class AbstractFurnaceBlock BaseEntityBlock
+class AbstractFurnaceBlockEntity BaseContainerBlockEntity
+class AbstractSkullBlock BaseEntityBlock
+class AbstractZombieModel HumanoidModel
+class AgeableHierarchicalModel HierarchicalModel
+class AgeableListModel EntityModel
+class AirBlock Block
+class AllayModel HierarchicalModel
+class AmethystBlock Block
+class AmethystClusterBlock AmethystBlock
+class AnvilBlock FallingBlock
+class ArmadilloModel AgeableHierarchicalModel
+class ArmorStandArmorModel HumanoidModel
+class ArmorStandModel ArmorStandArmorModel
+class AttachedStemBlock BushBlock
+class AxolotlModel AgeableListModel
+class AzaleaBlock BushBlock
+class BambooSaplingBlock Block
+class BambooStalkBlock Block
+class BannerBlock AbstractBannerBlock
+class BannerBlockEntity BlockEntity
+class BannerRenderer -
+class BarrelBlock BaseEntityBlock
+class BarrelBlockEntity RandomizableContainerBlockEntity
+class BarrierBlock Block
+class BaseContainerBlockEntity BlockEntity
+class BaseCoralFanBlock BaseCoralPlantTypeBlock
+class BaseCoralPlantBlock BaseCoralPlantTypeBlock
+class BaseCoralPlantTypeBlock Block
+class BaseCoralWallFanBlock BaseCoralFanBlock
+class BaseEntityBlock Block
+class BaseFireBlock Block
+class BasePressurePlateBlock Block
+class BaseRailBlock Block
+class BaseTorchBlock Block
+class BatModel HierarchicalModel
+class BeaconBlock BaseEntityBlock
+class BeaconBlockEntity BlockEntity
+class BeaconRenderer -
+class BedBlock HorizontalDirectionalBlock
+class BedBlockEntity BlockEntity
+class BedRenderer -
+class BeeModel AgeableListModel
+class BeehiveBlock BaseEntityBlock
+class BeehiveBlockEntity BlockEntity
+class BeetrootBlock CropBlock
+class BellBlock BaseEntityBlock
+class BellBlockEntity BlockEntity
+class BellRenderer -
+class BigDripleafBlock HorizontalDirectionalBlock
+class BigDripleafStemBlock HorizontalDirectionalBlock
+class BlastFurnaceBlock AbstractFurnaceBlock
+class BlastFurnaceBlockEntity AbstractFurnaceBlockEntity
+class BlazeModel HierarchicalModel
+class Block BlockBehaviour
+class BlockBehaviour -
+class BlockBehaviour$BlockStateBase StateHolder
+class BlockEntity -
+class BlockState BlockBehaviour$BlockStateBase
+class BoatModel ListModel
+class BoggedModel SkeletonModel
+class BookModel Model
+class BooleanProperty Property
+class BreezeModel HierarchicalModel
+class BrewingStandBlock BaseEntityBlock
+class BrewingStandBlockEntity BaseContainerBlockEntity
+class BrushableBlock BaseEntityBlock
+class BrushableBlockEntity BlockEntity
+class BrushableBlockRenderer -
+class BubbleColumnBlock Block
+class BuddingAmethystBlock AmethystBlock
+class BushBlock Block
+class ButtonBlock FaceAttachedHorizontalDirectionalBlock
+class CactusBlock Block
+class CakeBlock Block
+class CalibratedSculkSensorBlock SculkSensorBlock
+class CalibratedSculkSensorBlockEntity SculkSensorBlockEntity
+class CamelModel HierarchicalModel
+class CampfireBlock BaseEntityBlock
+class CampfireBlockEntity BlockEntity
+class CampfireRenderer -
+class CandleBlock AbstractCandleBlock
+class CandleCakeBlock AbstractCandleBlock
+class CarpetBlock Block
+class CarrotBlock CropBlock
+class CartographyTableBlock Block
+class CarvedPumpkinBlock HorizontalDirectionalBlock
+class CatModel OcelotModel
+class CauldronBlock AbstractCauldronBlock
+class CaveVinesBlock GrowingPlantHeadBlock
+class CaveVinesPlantBlock GrowingPlantBodyBlock
+class CeilingHangingSignBlock SignBlock
+class ChainBlock RotatedPillarBlock
+class CherryLeavesBlock LeavesBlock
+class ChestBlock AbstractChestBlock
+class ChestBlockEntity RandomizableContainerBlockEntity
+class ChestBoatModel BoatModel
+class ChestRaftModel RaftModel
+class ChestRenderer -
+class ChestedHorseModel HorseModel
+class ChickenModel AgeableListModel
+class ChiseledBookShelfBlock BaseEntityBlock
+class ChiseledBookShelfBlockEntity BlockEntity
+class ChorusFlowerBlock Block
+class ChorusPlantBlock PipeBlock
+class CocoaBlock HorizontalDirectionalBlock
+class CodModel HierarchicalModel
+class ColorableAgeableListModel AgeableListModel
+class ColorableHierarchicalModel HierarchicalModel
+class ColoredFallingBlock FallingBlock
+class CommandBlock BaseEntityBlock
+class CommandBlockEntity BlockEntity
+class ComparatorBlock DiodeBlock
+class ComparatorBlockEntity BlockEntity
+class ComposterBlock Block
+class ConcretePowderBlock FallingBlock
+class ConduitBlock BaseEntityBlock
+class ConduitBlockEntity BlockEntity
+class ConduitRenderer -
+class CopperBulbBlock Block
+class CoralBlock Block
+class CoralFanBlock BaseCoralFanBlock
+class CoralPlantBlock BaseCoralPlantTypeBlock
+class CoralWallFanBlock BaseCoralWallFanBlock
+class CowModel QuadrupedModel
+class CrafterBlock BaseEntityBlock
+class CrafterBlockEntity RandomizableContainerBlockEntity
+class CraftingTableBlock Block
+class CreeperModel HierarchicalModel
+class CropBlock BushBlock
+class CrossCollisionBlock Block
+class CryingObsidianBlock Block
+class DaylightDetectorBlock BaseEntityBlock
+class DaylightDetectorBlockEntity BlockEntity
+class DeadBushBlock BushBlock
+class DecoratedPotBlock BaseEntityBlock
+class DecoratedPotBlockEntity BlockEntity
+class DecoratedPotRenderer -
+class DetectorRailBlock BaseRailBlock
+class DiodeBlock HorizontalDirectionalBlock
+class DirectionProperty EnumProperty
+class DirectionalBlock Block
+class DirtPathBlock Block
+class DispenserBlock BaseEntityBlock
+class DispenserBlockEntity RandomizableContainerBlockEntity
+class DolphinModel HierarchicalModel
+class DoorBlock Block
+class DoublePlantBlock BushBlock
+class DragonEggBlock FallingBlock
+class DragonHeadModel SkullModelBase
+class DropExperienceBlock Block
+class DropperBlock DispenserBlock
+class DropperBlockEntity DispenserBlockEntity
+class DrownedModel ZombieModel
+class ElytraModel AgeableListModel
+class EnchantTableRenderer -
+class EnchantingTableBlock BaseEntityBlock
+class EnchantingTableBlockEntity BlockEntity
+class EndGatewayBlock BaseEntityBlock
+class EndPortalBlock BaseEntityBlock
+class EndPortalFrameBlock Block
+class EndRodBlock RodBlock
+class EnderChestBlock AbstractChestBlock
+class EnderChestBlockEntity BlockEntity
+class EnderDragonRenderer$DragonModel EntityModel
+class EndermanModel HumanoidModel
+class EndermiteModel HierarchicalModel
+class EntityModel Model
+class EnumProperty Property
+class EquipableCarvedPumpkinBlock CarvedPumpkinBlock
+class EvokerFangsModel HierarchicalModel
+class FaceAttachedHorizontalDirectionalBlock HorizontalDirectionalBlock
+class FallingBlock Block
+class FarmBlock Block
+class FenceBlock CrossCollisionBlock
+class FenceGateBlock HorizontalDirectionalBlock
+class FireBlock BaseFireBlock
+class FletchingTableBlock CraftingTableBlock
+class FlowerBlock BushBlock
+class FlowerPotBlock Block
+class FluidState StateHolder
+class FoxModel AgeableListModel
+class FrogModel HierarchicalModel
+class FrogspawnBlock Block
+class FrostedIceBlock IceBlock
+class FungusBlock BushBlock
+class FurnaceBlock AbstractFurnaceBlock
+class FurnaceBlockEntity AbstractFurnaceBlockEntity
+class GhastModel HierarchicalModel
+class GiantZombieModel AbstractZombieModel
+class GlazedTerracottaBlock HorizontalDirectionalBlock
+class GlowLichenBlock MultifaceBlock
+class GoatModel QuadrupedModel
+class GrassBlock SpreadingSnowyDirtBlock
+class GrindstoneBlock FaceAttachedHorizontalDirectionalBlock
+class GrowingPlantBlock Block
+class GrowingPlantBodyBlock GrowingPlantBlock
+class GrowingPlantHeadBlock GrowingPlantBlock
+class GuardianModel HierarchicalModel
+class HalfTransparentBlock Block
+class HangingRootsBlock Block
+class HangingSignBlockEntity SignBlockEntity
+class HangingSignRenderer SignRenderer
+class HangingSignRenderer$HangingSignModel Model
+class HayBlock RotatedPillarBlock
+class HeavyCoreBlock Block
+class HierarchicalModel EntityModel
+class HoglinModel AgeableListModel
+class HoneyBlock HalfTransparentBlock
+class HopperBlock BaseEntityBlock
+class HopperBlockEntity RandomizableContainerBlockEntity
+class HorizontalDirectionalBlock Block
+class HorseModel AgeableListModel
+class HugeMushroomBlock Block
+class HumanoidArmorModel HumanoidModel
+class HumanoidModel AgeableListModel
+class IceBlock HalfTransparentBlock
+class IllagerModel HierarchicalModel
+class InfestedBlock Block
+class InfestedRotatedPillarBlock InfestedBlock
+class IntegerProperty Property
+class IronBarsBlock CrossCollisionBlock
+class IronGolemModel HierarchicalModel
+class JigsawBlock Block
+class JigsawBlockEntity BlockEntity
+class JukeboxBlock BaseEntityBlock
+class JukeboxBlockEntity BlockEntity
+class KelpBlock GrowingPlantHeadBlock
+class KelpPlantBlock GrowingPlantBodyBlock
+class LadderBlock Block
+class LanternBlock Block
+class LavaCauldronBlock AbstractCauldronBlock
+class LavaSlimeModel HierarchicalModel
+class LayeredCauldronBlock AbstractCauldronBlock
+class LeashKnotModel HierarchicalModel
+class LeavesBlock Block
+class LecternBlock BaseEntityBlock
+class LecternBlockEntity BlockEntity
+class LecternRenderer -
+class LeverBlock FaceAttachedHorizontalDirectionalBlock
+class LightBlock Block
+class LightningRodBlock RodBlock
+class LiquidBlock Block
+class ListModel EntityModel
+class LlamaModel EntityModel
+class LlamaSpitModel HierarchicalModel
+class LoomBlock HorizontalDirectionalBlock
+class MagmaBlock Block
+class MangroveLeavesBlock LeavesBlock
+class MangrovePropaguleBlock SaplingBlock
+class MangroveRootsBlock Block
+class MinecartModel HierarchicalModel
+class Model -
+class MossBlock Block
+class MovingPistonBlock BaseEntityBlock
+class MudBlock Block
+class MultifaceBlock Block
+class MushroomBlock BushBlock
+class MyceliumBlock SpreadingSnowyDirtBlock
+class NetherPortalBlock Block
+class NetherSproutsBlock BushBlock
+class NetherWartBlock BushBlock
+class NetherrackBlock Block
+class NoteBlock Block
+class NyliumBlock Block
+class ObserverBlock DirectionalBlock
+class OcelotModel AgeableListModel
+class PandaModel QuadrupedModel
+class ParrotModel HierarchicalModel
+class PhantomModel HierarchicalModel
+class PigModel QuadrupedModel
+class PiglinHeadModel SkullModelBase
+class PiglinModel PlayerModel
+class PiglinWallSkullBlock WallSkullBlock
+class PinkPetalsBlock BushBlock
+class PipeBlock Block
+class PistonBaseBlock DirectionalBlock
+class PistonHeadBlock DirectionalBlock
+class PistonHeadRenderer -
+class PistonMovingBlockEntity BlockEntity
+class PitcherCropBlock DoublePlantBlock
+class PlayerHeadBlock SkullBlock
+class PlayerModel HumanoidModel
+class PlayerWallHeadBlock WallSkullBlock
+class PointedDripstoneBlock Block
+class PolarBearModel QuadrupedModel
+class PotatoBlock CropBlock
+class PowderSnowBlock Block
+class PoweredBlock Block
+class PoweredRailBlock BaseRailBlock
+class PressurePlateBlock BasePressurePlateBlock
+class Property -
+class PufferfishBigModel HierarchicalModel
+class PufferfishMidModel HierarchicalModel
+class PufferfishSmallModel HierarchicalModel
+class PumpkinBlock Block
+class QuadrupedModel AgeableListModel
+class RabbitModel EntityModel
+class RaftModel ListModel
+class RailBlock BaseRailBlock
+class RandomizableContainerBlockEntity BaseContainerBlockEntity
+class RavagerModel HierarchicalModel
+class RedStoneOreBlock Block
+class RedStoneWireBlock Block
+class RedstoneLampBlock Block
+class RedstoneTorchBlock BaseTorchBlock
+class RedstoneWallTorchBlock RedstoneTorchBlock
+class RepeaterBlock DiodeBlock
+class RespawnAnchorBlock Block
+class RodBlock DirectionalBlock
+class RootedDirtBlock Block
+class RootsBlock BushBlock
+class RotatedPillarBlock Block
+class SalmonModel HierarchicalModel
+class SaplingBlock BushBlock
+class ScaffoldingBlock Block
+class SculkBlock DropExperienceBlock
+class SculkCatalystBlock BaseEntityBlock
+class SculkCatalystBlockEntity BlockEntity
+class SculkSensorBlock BaseEntityBlock
+class SculkSensorBlockEntity BlockEntity
+class SculkShriekerBlock BaseEntityBlock
+class SculkShriekerBlockEntity BlockEntity
+class SculkVeinBlock MultifaceBlock
+class SeaPickleBlock BushBlock
+class SeagrassBlock BushBlock
+class SheepFurModel QuadrupedModel
+class SheepModel QuadrupedModel
+class ShieldModel Model
+class ShulkerBoxBlock BaseEntityBlock
+class ShulkerBoxBlockEntity RandomizableContainerBlockEntity
+class ShulkerBoxRenderer -
+class ShulkerBulletModel HierarchicalModel
+class ShulkerModel ListModel
+class SignBlock BaseEntityBlock
+class SignBlockEntity BlockEntity
+class SignRenderer -
+class SignRenderer$SignModel Model
+class SilverfishModel HierarchicalModel
+class SkeletonModel HumanoidModel
+class SkullBlock AbstractSkullBlock
+class SkullBlockEntity BlockEntity
+class SkullBlockRenderer -
+class SkullModel SkullModelBase
+class SkullModelBase Model
+class SlabBlock Block
+class SlimeBlock HalfTransparentBlock
+class SlimeModel HierarchicalModel
+class SmallDripleafBlock DoublePlantBlock
+class SmithingTableBlock CraftingTableBlock
+class SmokerBlock AbstractFurnaceBlock
+class SmokerBlockEntity AbstractFurnaceBlockEntity
+class SnifferEggBlock Block
+class SnifferModel AgeableHierarchicalModel
+class SnowGolemModel HierarchicalModel
+class SnowLayerBlock Block
+class SnowyDirtBlock Block
+class SoulFireBlock BaseFireBlock
+class SoulSandBlock Block
+class SpawnerBlock BaseEntityBlock
+class SpawnerBlockEntity BlockEntity
+class SpawnerRenderer -
+class SpiderModel HierarchicalModel
+class SpongeBlock Block
+class SporeBlossomBlock Block
+class SpreadingSnowyDirtBlock SnowyDirtBlock
+class SquidModel HierarchicalModel
+class StainedGlassBlock TransparentBlock
+class StainedGlassPaneBlock IronBarsBlock
+class StairBlock Block
+class StandingSignBlock SignBlock
+class StateHolder -
+class StemBlock BushBlock
+class StonecutterBlock Block
+class StriderModel HierarchicalModel
+class StructureBlock BaseEntityBlock
+class StructureBlockEntity BlockEntity
+class StructureBlockRenderer -
+class StructureVoidBlock Block
+class SugarCaneBlock Block
+class SweetBerryBushBlock BushBlock
+class TadpoleModel AgeableListModel
+class TallFlowerBlock DoublePlantBlock
+class TallGrassBlock BushBlock
+class TallSeagrassBlock DoublePlantBlock
+class TargetBlock Block
+class TheEndGatewayBlockEntity TheEndPortalBlockEntity
+class TheEndGatewayRenderer TheEndPortalRenderer
+class TheEndPortalBlockEntity BlockEntity
+class TheEndPortalRenderer -
+class TintedGlassBlock TransparentBlock
+class TntBlock Block
+class TorchBlock BaseTorchBlock
+class TorchflowerCropBlock CropBlock
+class TransparentBlock HalfTransparentBlock
+class TrapDoorBlock HorizontalDirectionalBlock
+class TrappedChestBlock ChestBlock
+class TrappedChestBlockEntity ChestBlockEntity
+class TrialSpawnerBlock BaseEntityBlock
+class TrialSpawnerBlockEntity BlockEntity
+class TrialSpawnerRenderer -
+class TridentModel Model
+class TripWireBlock Block
+class TripWireHookBlock Block
+class TropicalFishModelA ColorableHierarchicalModel
+class TropicalFishModelB ColorableHierarchicalModel
+class TurtleEggBlock Block
+class TurtleModel QuadrupedModel
+class TwistingVinesBlock GrowingPlantHeadBlock
+class TwistingVinesPlantBlock GrowingPlantBodyBlock
+class VaultBlock BaseEntityBlock
+class VaultBlockEntity BlockEntity
+class VaultRenderer -
+class VexModel HierarchicalModel
+class VillagerModel HierarchicalModel
+class VineBlock Block
+class WallBannerBlock AbstractBannerBlock
+class WallBlock Block
+class WallHangingSignBlock SignBlock
+class WallSignBlock SignBlock
+class WallSkullBlock AbstractSkullBlock
+class WallTorchBlock TorchBlock
+class WardenModel HierarchicalModel
+class WaterlilyBlock BushBlock
+class WaterloggedTransparentBlock TransparentBlock
+class WeatheringCopperBulbBlock CopperBulbBlock
+class WeatheringCopperDoorBlock DoorBlock
+class WeatheringCopperFullBlock Block
+class WeatheringCopperGrateBlock WaterloggedTransparentBlock
+class WeatheringCopperSlabBlock SlabBlock
+class WeatheringCopperStairBlock StairBlock
+class WeatheringCopperTrapDoorBlock TrapDoorBlock
+class WebBlock Block
+class WeepingVinesBlock GrowingPlantHeadBlock
+class WeepingVinesPlantBlock GrowingPlantBodyBlock
+class WeightedPressurePlateBlock BasePressurePlateBlock
+class WetSpongeBlock Block
+class WindChargeModel HierarchicalModel
+class WitchModel VillagerModel
+class WitherBossModel HierarchicalModel
+class WitherRoseBlock FlowerBlock
+class WitherSkullBlock SkullBlock
+class WitherWallSkullBlock WallSkullBlock
+class WolfModel ColorableAgeableListModel
+class WoolCarpetBlock CarpetBlock
+class ZombieModel AbstractZombieModel
+class ZombieVillagerModel HumanoidModel
+enum AttachFace FLOOR=floor WALL=wall CEILING=ceiling
+enum BambooLeaves NONE=none SMALL=small LARGE=large
+enum BedPart HEAD=head FOOT=foot
+enum BellAttachType FLOOR=floor CEILING=ceiling SINGLE_WALL=single_wall DOUBLE_WALL=double_wall
+enum ChestType SINGLE=single LEFT=left RIGHT=right
+enum ComparatorMode COMPARE=compare SUBTRACT=subtract
+enum Direction DOWN=down UP=up NORTH=north SOUTH=south WEST=west EAST=east
+enum Direction$Axis X=x Y=y Z=z
+enum DoorHingeSide LEFT=left RIGHT=right
+enum DoubleBlockHalf UPPER=upper LOWER=lower
+enum DripstoneThickness TIP_MERGE=tip_merge TIP=tip FRUSTUM=frustum MIDDLE=middle BASE=base
+enum FrontAndTop DOWN_EAST=down_east DOWN_NORTH=down_north DOWN_SOUTH=down_south DOWN_WEST=down_west UP_EAST=up_east UP_NORTH=up_north UP_SOUTH=up_south UP_WEST=up_west WEST_UP=west_up EAST_UP=east_up NORTH_UP=north_up SOUTH_UP=south_up
+enum DyeColor WHITE=white ORANGE=orange MAGENTA=magenta LIGHT_BLUE=light_blue YELLOW=yellow LIME=lime PINK=pink GRAY=gray LIGHT_GRAY=light_gray CYAN=cyan PURPLE=purple BLUE=blue BROWN=brown GREEN=green RED=red BLACK=black
+enum Half TOP=top BOTTOM=bottom
+enum NoteBlockInstrument HARP=harp BASEDRUM=basedrum SNARE=snare HAT=hat BASS=bass FLUTE=flute BELL=bell GUITAR=guitar CHIME=chime XYLOPHONE=xylophone IRON_XYLOPHONE=iron_xylophone COW_BELL=cow_bell DIDGERIDOO=didgeridoo BIT=bit BANJO=banjo PLING=pling ZOMBIE=zombie SKELETON=skeleton CREEPER=creeper DRAGON=dragon WITHER_SKELETON=wither_skeleton PIGLIN=piglin CUSTOM_HEAD=custom_head
+enum PistonType DEFAULT=normal STICKY=sticky
+enum RailShape NORTH_SOUTH=north_south EAST_WEST=east_west ASCENDING_EAST=ascending_east ASCENDING_WEST=ascending_west ASCENDING_NORTH=ascending_north ASCENDING_SOUTH=ascending_south SOUTH_EAST=south_east SOUTH_WEST=south_west NORTH_WEST=north_west NORTH_EAST=north_east
+enum RedstoneSide UP=up SIDE=side NONE=none
+enum SculkSensorPhase INACTIVE=inactive ACTIVE=active COOLDOWN=cooldown
+enum SlabType TOP=top BOTTOM=bottom DOUBLE=double
+enum StairsShape STRAIGHT=straight INNER_LEFT=inner_left INNER_RIGHT=inner_right OUTER_LEFT=outer_left OUTER_RIGHT=outer_right
+enum StructureMode SAVE=save LOAD=load CORNER=corner DATA=data
+enum Tilt NONE=none UNSTABLE=unstable PARTIAL=partial FULL=full
+enum TrialSpawnerState INACTIVE=inactive WAITING_FOR_PLAYERS=waiting_for_players ACTIVE=active WAITING_FOR_REWARD_EJECTION=waiting_for_reward_ejection EJECTING_REWARD=ejecting_reward COOLDOWN=cooldown
+enum VaultState INACTIVE=inactive ACTIVE=active UNLOCKING=unlocking EJECTING=ejecting
+enum WallSide NONE=none LOW=low TALL=tall
+property ATTACHED attached bool
+property BOTTOM bottom bool
+property CONDITIONAL conditional bool
+property DISARMED disarmed bool
+property DRAG drag bool
+property ENABLED enabled bool
+property EXTENDED extended bool
+property EYE eye bool
+property FALLING falling bool
+property HANGING hanging bool
+property HAS_BOTTLE_0 has_bottle_0 bool
+property HAS_BOTTLE_1 has_bottle_1 bool
+property HAS_BOTTLE_2 has_bottle_2 bool
+property HAS_RECORD has_record bool
+property HAS_BOOK has_book bool
+property INVERTED inverted bool
+property IN_WALL in_wall bool
+property LIT lit bool
+property LOCKED locked bool
+property OCCUPIED occupied bool
+property OPEN open bool
+property PERSISTENT persistent bool
+property POWERED powered bool
+property SHORT short bool
+property SIGNAL_FIRE signal_fire bool
+property SNOWY snowy bool
+property TRIGGERED triggered bool
+property UNSTABLE unstable bool
+property WATERLOGGED waterlogged bool
+property BERRIES berries bool
+property BLOOM bloom bool
+property SHRIEKING shrieking bool
+property CAN_SUMMON can_summon bool
+property HORIZONTAL_AXIS axis enum Direction$Axis x z
+property AXIS axis enum Direction$Axis x y z
+property UP up bool
+property DOWN down bool
+property NORTH north bool
+property EAST east bool
+property SOUTH south bool
+property WEST west bool
+property FACING facing enum Direction north east south west up down
+property FACING_HOPPER facing enum Direction down north south west east
+property HORIZONTAL_FACING facing enum Direction north east south west
+property FLOWER_AMOUNT flower_amount int 1 4
+property ORIENTATION orientation enum FrontAndTop down_east down_north down_south down_west up_east up_north up_south up_west west_up east_up north_up south_up
+property ATTACH_FACE face enum AttachFace floor wall ceiling
+property BELL_ATTACHMENT attachment enum BellAttachType floor ceiling single_wall double_wall
+property EAST_WALL east enum WallSide none low tall
+property NORTH_WALL north enum WallSide none low tall
+property SOUTH_WALL south enum WallSide none low tall
+property WEST_WALL west enum WallSide none low tall
+property EAST_REDSTONE east enum RedstoneSide up side none
+property NORTH_REDSTONE north enum RedstoneSide up side none
+property SOUTH_REDSTONE south enum RedstoneSide up side none
+property WEST_REDSTONE west enum RedstoneSide up side none
+property DOUBLE_BLOCK_HALF half enum DoubleBlockHalf upper lower
+property HALF half enum Half top bottom
+property RAIL_SHAPE shape enum RailShape north_south east_west ascending_east ascending_west ascending_north ascending_south south_east south_west north_west north_east
+property RAIL_SHAPE_STRAIGHT shape enum RailShape north_south east_west ascending_east ascending_west ascending_north ascending_south south_east south_west north_west north_east
+property AGE_1 age int 0 1
+property AGE_2 age int 0 2
+property AGE_3 age int 0 3
+property AGE_4 age int 0 4
+property AGE_5 age int 0 5
+property AGE_7 age int 0 7
+property AGE_15 age int 0 15
+property AGE_25 age int 0 25
+property BITES bites int 0 6
+property CANDLES candles int 1 4
+property DELAY delay int 1 4
+property DISTANCE distance int 1 7
+property EGGS eggs int 1 4
+property HATCH hatch int 0 2
+property LAYERS layers int 1 8
+property LEVEL_CAULDRON level int 1 3
+property LEVEL_COMPOSTER level int 0 8
+property LEVEL_FLOWING level int 1 8
+property LEVEL_HONEY honey_level int 0 5
+property LEVEL level int 0 15
+property MOISTURE moisture int 0 7
+property NOTE note int 0 24
+property PICKLES pickles int 1 4
+property POWER power int 0 15
+property STAGE stage int 0 1
+property STABILITY_DISTANCE distance int 0 7
+property RESPAWN_ANCHOR_CHARGES charges int 0 4
+property ROTATION_16 rotation int 0 15
+property BED_PART part enum BedPart head foot
+property CHEST_TYPE type enum ChestType single left right
+property MODE_COMPARATOR mode enum ComparatorMode compare subtract
+property DOOR_HINGE hinge enum DoorHingeSide left right
+property NOTEBLOCK_INSTRUMENT instrument enum NoteBlockInstrument harp basedrum snare hat bass flute bell guitar chime xylophone iron_xylophone cow_bell didgeridoo bit banjo pling zombie skeleton creeper dragon wither_skeleton piglin custom_head
+property PISTON_TYPE type enum PistonType normal sticky
+property SLAB_TYPE type enum SlabType top bottom double
+property STAIRS_SHAPE shape enum StairsShape straight inner_left inner_right outer_left outer_right
+property STRUCTUREBLOCK_MODE mode enum StructureMode save load corner data
+property BAMBOO_LEAVES leaves enum BambooLeaves none small large
+property TILT tilt enum Tilt none unstable partial full
+property VERTICAL_DIRECTION vertical_direction enum Direction down up north south west east
+property DRIPSTONE_THICKNESS thickness enum DripstoneThickness tip_merge tip frustum middle base
+property SCULK_SENSOR_PHASE sculk_sensor_phase enum SculkSensorPhase inactive active cooldown
+property CHISELED_BOOKSHELF_SLOT_0_OCCUPIED slot_0_occupied bool
+property CHISELED_BOOKSHELF_SLOT_1_OCCUPIED slot_1_occupied bool
+property CHISELED_BOOKSHELF_SLOT_2_OCCUPIED slot_2_occupied bool
+property CHISELED_BOOKSHELF_SLOT_3_OCCUPIED slot_3_occupied bool
+property CHISELED_BOOKSHELF_SLOT_4_OCCUPIED slot_4_occupied bool
+property CHISELED_BOOKSHELF_SLOT_5_OCCUPIED slot_5_occupied bool
+property DUSTED dusted int 0 3
+property CRACKED cracked bool
+property CRAFTING crafting bool
+property TRIAL_SPAWNER_STATE trial_spawner_state enum TrialSpawnerState inactive waiting_for_players active waiting_for_reward_ejection ejecting_reward cooldown
+property VAULT_STATE vault_state enum VaultState inactive active unlocking ejecting
+property OMINOUS ominous bool
+static AbstractCandleBlock LIT LIT
+static AbstractFurnaceBlock FACING HORIZONTAL_FACING
+static AbstractFurnaceBlock LIT LIT
+static AbstractSkullBlock POWERED POWERED
+static AmethystClusterBlock FACING FACING
+static AmethystClusterBlock WATERLOGGED WATERLOGGED
+static AnvilBlock FACING HORIZONTAL_FACING
+static AttachedStemBlock FACING HORIZONTAL_FACING
+static BambooStalkBlock AGE AGE_1
+static BambooStalkBlock LEAVES BAMBOO_LEAVES
+static BambooStalkBlock STAGE STAGE
+static BannerBlock ROTATION ROTATION_16
+static BarrelBlock FACING FACING
+static BarrelBlock OPEN OPEN
+static BarrierBlock WATERLOGGED WATERLOGGED
+static BaseCoralPlantTypeBlock WATERLOGGED WATERLOGGED
+static BaseCoralWallFanBlock FACING HORIZONTAL_FACING
+static BaseRailBlock WATERLOGGED WATERLOGGED
+static BedBlock OCCUPIED OCCUPIED
+static BedBlock PART BED_PART
+static BeehiveBlock FACING HORIZONTAL_FACING
+static BeehiveBlock HONEY_LEVEL LEVEL_HONEY
+static BeetrootBlock AGE AGE_3
+static BellBlock ATTACHMENT BELL_ATTACHMENT
+static BellBlock FACING HORIZONTAL_FACING
+static BellBlock POWERED POWERED
+static BigDripleafBlock TILT TILT
+static BigDripleafBlock WATERLOGGED WATERLOGGED
+static BigDripleafStemBlock WATERLOGGED WATERLOGGED
+static BrushableBlock DUSTED DUSTED
+static BubbleColumnBlock DRAG_DOWN DRAG
+static ButtonBlock POWERED POWERED
+static CactusBlock AGE AGE_15
+static CakeBlock BITES BITES
+static CalibratedSculkSensorBlock FACING HORIZONTAL_FACING
+static CampfireBlock FACING HORIZONTAL_FACING
+static CampfireBlock LIT LIT
+static CampfireBlock SIGNAL_FIRE SIGNAL_FIRE
+static CampfireBlock WATERLOGGED WATERLOGGED
+static CandleBlock CANDLES CANDLES
+static CandleBlock LIT LIT
+static CandleBlock WATERLOGGED WATERLOGGED
+static CandleCakeBlock LIT LIT
+static CarvedPumpkinBlock FACING HORIZONTAL_FACING
+static CeilingHangingSignBlock ATTACHED ATTACHED
+static CeilingHangingSignBlock ROTATION ROTATION_16
+static ChainBlock WATERLOGGED WATERLOGGED
+static ChestBlock FACING HORIZONTAL_FACING
+static ChestBlock TYPE CHEST_TYPE
+static ChestBlock WATERLOGGED WATERLOGGED
+static ChorusFlowerBlock AGE AGE_5
+static CocoaBlock AGE AGE_2
+static CommandBlock CONDITIONAL CONDITIONAL
+static CommandBlock FACING FACING
+static ComparatorBlock MODE MODE_COMPARATOR
+static ComposterBlock LEVEL LEVEL_COMPOSTER
+static ConduitBlock WATERLOGGED WATERLOGGED
+static CopperBulbBlock LIT LIT
+static CopperBulbBlock POWERED POWERED
+static CrafterBlock CRAFTING CRAFTING
+static CrafterBlock ORIENTATION ORIENTATION
+static CrafterBlock TRIGGERED TRIGGERED
+static CropBlock AGE AGE_7
+static CrossCollisionBlock EAST EAST
+static CrossCollisionBlock NORTH NORTH
+static CrossCollisionBlock SOUTH SOUTH
+static CrossCollisionBlock WATERLOGGED WATERLOGGED
+static CrossCollisionBlock WEST WEST
+static DaylightDetectorBlock INVERTED INVERTED
+static DaylightDetectorBlock POWER POWER
+static DecoratedPotBlock CRACKED CRACKED
+static DecoratedPotBlock HORIZONTAL_FACING HORIZONTAL_FACING
+static DecoratedPotBlock WATERLOGGED WATERLOGGED
+static DetectorRailBlock POWERED POWERED
+static DetectorRailBlock SHAPE RAIL_SHAPE_STRAIGHT
+static DiodeBlock POWERED POWERED
+static DirectionalBlock FACING FACING
+static DispenserBlock FACING FACING
+static DispenserBlock TRIGGERED TRIGGERED
+static DoorBlock FACING HORIZONTAL_FACING
+static DoorBlock HALF DOUBLE_BLOCK_HALF
+static DoorBlock HINGE DOOR_HINGE
+static DoorBlock OPEN OPEN
+static DoorBlock POWERED POWERED
+static DoublePlantBlock HALF DOUBLE_BLOCK_HALF
+static EndPortalFrameBlock FACING HORIZONTAL_FACING
+static EndPortalFrameBlock HAS_EYE EYE
+static EnderChestBlock FACING HORIZONTAL_FACING
+static EnderChestBlock WATERLOGGED WATERLOGGED
+static FaceAttachedHorizontalDirectionalBlock FACE ATTACH_FACE
+static FarmBlock MOISTURE MOISTURE
+static FenceGateBlock IN_WALL IN_WALL
+static FenceGateBlock OPEN OPEN
+static FenceGateBlock POWERED POWERED
+static FireBlock AGE AGE_15
+static FireBlock EAST EAST
+static FireBlock NORTH NORTH
+static FireBlock SOUTH SOUTH
+static FireBlock UP UP
+static FireBlock WEST WEST
+static FrostedIceBlock AGE AGE_3
+static GlowLichenBlock WATERLOGGED WATERLOGGED
+static GrowingPlantHeadBlock AGE AGE_25
+static HangingRootsBlock WATERLOGGED WATERLOGGED
+static HopperBlock ENABLED ENABLED
+static HopperBlock FACING FACING_HOPPER
+static HorizontalDirectionalBlock FACING HORIZONTAL_FACING
+static HugeMushroomBlock DOWN DOWN
+static HugeMushroomBlock EAST EAST
+static HugeMushroomBlock NORTH NORTH
+static HugeMushroomBlock SOUTH SOUTH
+static HugeMushroomBlock UP UP
+static HugeMushroomBlock WEST WEST
+static JigsawBlock ORIENTATION ORIENTATION
+static JukeboxBlock HAS_RECORD HAS_RECORD
+static LadderBlock FACING HORIZONTAL_FACING
+static LadderBlock WATERLOGGED WATERLOGGED
+static LanternBlock HANGING HANGING
+static LanternBlock WATERLOGGED WATERLOGGED
+static LayeredCauldronBlock LEVEL LEVEL_CAULDRON
+static LeavesBlock DISTANCE DISTANCE
+static LeavesBlock PERSISTENT PERSISTENT
+static LeavesBlock WATERLOGGED WATERLOGGED
+static LecternBlock FACING HORIZONTAL_FACING
+static LecternBlock HAS_BOOK HAS_BOOK
+static LecternBlock POWERED POWERED
+static LeverBlock POWERED POWERED
+static LightBlock LEVEL LEVEL
+static LightBlock WATERLOGGED WATERLOGGED
+static LightningRodBlock POWERED POWERED
+static LightningRodBlock WATERLOGGED WATERLOGGED
+static LiquidBlock LEVEL LEVEL
+static MangrovePropaguleBlock AGE AGE_4
+static MangrovePropaguleBlock HANGING HANGING
+static MangrovePropaguleBlock WATERLOGGED WATERLOGGED
+static MangroveRootsBlock WATERLOGGED WATERLOGGED
+static MovingPistonBlock FACING FACING
+static MovingPistonBlock TYPE PISTON_TYPE
+static NetherPortalBlock AXIS HORIZONTAL_AXIS
+static NetherWartBlock AGE AGE_3
+static NoteBlock INSTRUMENT NOTEBLOCK_INSTRUMENT
+static NoteBlock NOTE NOTE
+static NoteBlock POWERED POWERED
+static ObserverBlock POWERED POWERED
+static PinkPetalsBlock AMOUNT FLOWER_AMOUNT
+static PinkPetalsBlock FACING HORIZONTAL_FACING
+static PipeBlock DOWN DOWN
+static PipeBlock EAST EAST
+static PipeBlock NORTH NORTH
+static PipeBlock SOUTH SOUTH
+static PipeBlock UP UP
+static PipeBlock WEST WEST
+static PistonBaseBlock EXTENDED EXTENDED
+static PistonHeadBlock SHORT SHORT
+static PistonHeadBlock TYPE PISTON_TYPE
+static PitcherCropBlock AGE AGE_4
+static PointedDripstoneBlock THICKNESS DRIPSTONE_THICKNESS
+static PointedDripstoneBlock TIP_DIRECTION VERTICAL_DIRECTION
+static PointedDripstoneBlock WATERLOGGED WATERLOGGED
+static PoweredRailBlock POWERED POWERED
+static PoweredRailBlock SHAPE RAIL_SHAPE_STRAIGHT
+static PressurePlateBlock POWERED POWERED
+static RailBlock SHAPE RAIL_SHAPE
+static RedStoneOreBlock LIT LIT
+static RedStoneWireBlock EAST EAST_REDSTONE
+static RedStoneWireBlock NORTH NORTH_REDSTONE
+static RedStoneWireBlock POWER POWER
+static RedStoneWireBlock SOUTH SOUTH_REDSTONE
+static RedStoneWireBlock WEST WEST_REDSTONE
+static RedstoneLampBlock LIT LIT
+static RedstoneTorchBlock LIT LIT
+static RedstoneWallTorchBlock FACING HORIZONTAL_FACING
+static RedstoneWallTorchBlock LIT LIT
+static RepeaterBlock DELAY DELAY
+static RepeaterBlock LOCKED LOCKED
+static RespawnAnchorBlock CHARGE RESPAWN_ANCHOR_CHARGES
+static RotatedPillarBlock AXIS AXIS
+static SaplingBlock STAGE STAGE
+static ScaffoldingBlock BOTTOM BOTTOM
+static ScaffoldingBlock DISTANCE STABILITY_DISTANCE
+static ScaffoldingBlock WATERLOGGED WATERLOGGED
+static SculkCatalystBlock PULSE BLOOM
+static SculkSensorBlock PHASE SCULK_SENSOR_PHASE
+static SculkSensorBlock POWER POWER
+static SculkSensorBlock WATERLOGGED WATERLOGGED
+static SculkShriekerBlock CAN_SUMMON CAN_SUMMON
+static SculkShriekerBlock SHRIEKING SHRIEKING
+static SculkShriekerBlock WATERLOGGED WATERLOGGED
+static SculkVeinBlock WATERLOGGED WATERLOGGED
+static SeaPickleBlock PICKLES PICKLES
+static SeaPickleBlock WATERLOGGED WATERLOGGED
+static ShulkerBoxBlock FACING FACING
+static SignBlock WATERLOGGED WATERLOGGED
+static SkullBlock ROTATION ROTATION_16
+static SlabBlock TYPE SLAB_TYPE
+static SlabBlock WATERLOGGED WATERLOGGED
+static SmallDripleafBlock FACING HORIZONTAL_FACING
+static SmallDripleafBlock WATERLOGGED WATERLOGGED
+static SnifferEggBlock HATCH HATCH
+static SnowLayerBlock LAYERS LAYERS
+static SnowyDirtBlock SNOWY SNOWY
+static StairBlock FACING HORIZONTAL_FACING
+static StairBlock HALF HALF
+static StairBlock SHAPE STAIRS_SHAPE
+static StairBlock WATERLOGGED WATERLOGGED
+static StandingSignBlock ROTATION ROTATION_16
+static StemBlock AGE AGE_7
+static StonecutterBlock FACING HORIZONTAL_FACING
+static StructureBlock MODE STRUCTUREBLOCK_MODE
+static SugarCaneBlock AGE AGE_15
+static SweetBerryBushBlock AGE AGE_3
+static TallSeagrassBlock HALF DOUBLE_BLOCK_HALF
+static TargetBlock OUTPUT_POWER POWER
+static TntBlock UNSTABLE UNSTABLE
+static TorchflowerCropBlock AGE AGE_1
+static TrapDoorBlock HALF HALF
+static TrapDoorBlock OPEN OPEN
+static TrapDoorBlock POWERED POWERED
+static TrapDoorBlock WATERLOGGED WATERLOGGED
+static TrialSpawnerBlock OMINOUS OMINOUS
+static TrialSpawnerBlock STATE TRIAL_SPAWNER_STATE
+static TripWireBlock ATTACHED ATTACHED
+static TripWireBlock DISARMED DISARMED
+static TripWireBlock EAST EAST
+static TripWireBlock NORTH NORTH
+static TripWireBlock POWERED POWERED
+static TripWireBlock SOUTH SOUTH
+static TripWireBlock WEST WEST
+static TripWireHookBlock ATTACHED ATTACHED
+static TripWireHookBlock FACING HORIZONTAL_FACING
+static TripWireHookBlock POWERED POWERED
+static TurtleEggBlock EGGS EGGS
+static TurtleEggBlock HATCH HATCH
+static VaultBlock FACING HORIZONTAL_FACING
+static VaultBlock OMINOUS OMINOUS
+static VaultBlock STATE VAULT_STATE
+static VineBlock EAST EAST
+static VineBlock NORTH NORTH
+static VineBlock SOUTH SOUTH
+static VineBlock UP UP
+static VineBlock WEST WEST
+static WallBannerBlock FACING HORIZONTAL_FACING
+static WallBlock EAST_WALL EAST_WALL
+static WallBlock NORTH_WALL NORTH_WALL
+static WallBlock SOUTH_WALL SOUTH_WALL
+static WallBlock UP UP
+static WallBlock WATERLOGGED WATERLOGGED
+static WallBlock WEST_WALL WEST_WALL
+static WallHangingSignBlock FACING HORIZONTAL_FACING
+static WallSignBlock FACING HORIZONTAL_FACING
+static WallSkullBlock FACING HORIZONTAL_FACING
+static WallTorchBlock FACING HORIZONTAL_FACING
+static WaterloggedTransparentBlock WATERLOGGED WATERLOGGED
+static WeightedPressurePlateBlock POWER POWER
+state AbstractFurnaceBlock HORIZONTAL_FACING LIT
+state AbstractSkullBlock POWERED
+state AmethystClusterBlock WATERLOGGED FACING
+state AnvilBlock HORIZONTAL_FACING
+state AttachedStemBlock HORIZONTAL_FACING
+state BambooStalkBlock AGE_1 BAMBOO_LEAVES STAGE
+state BannerBlock ROTATION_16
+state BarrelBlock FACING OPEN
+state BarrierBlock WATERLOGGED
+state BaseCoralPlantTypeBlock WATERLOGGED
+state BaseCoralWallFanBlock HORIZONTAL_FACING WATERLOGGED
+state BedBlock HORIZONTAL_FACING BED_PART OCCUPIED
+state BeehiveBlock LEVEL_HONEY HORIZONTAL_FACING
+state BeetrootBlock AGE_3
+state BellBlock HORIZONTAL_FACING BELL_ATTACHMENT POWERED
+state BigDripleafBlock WATERLOGGED HORIZONTAL_FACING TILT
+state BigDripleafStemBlock WATERLOGGED HORIZONTAL_FACING
+state Block 
+state BrewingStandBlock 
+state BrushableBlock DUSTED
+state BubbleColumnBlock DRAG
+state ButtonBlock HORIZONTAL_FACING POWERED ATTACH_FACE
+state CactusBlock AGE_15
+state CakeBlock BITES
+state CalibratedSculkSensorBlock + HORIZONTAL_FACING
+state CampfireBlock LIT SIGNAL_FIRE WATERLOGGED HORIZONTAL_FACING
+state CandleBlock CANDLES LIT WATERLOGGED
+state CandleCakeBlock LIT
+state CarvedPumpkinBlock HORIZONTAL_FACING
+state CaveVinesBlock + 
+state CaveVinesPlantBlock 
+state CeilingHangingSignBlock ROTATION_16 ATTACHED WATERLOGGED
+state ChainBlock WATERLOGGED AXIS
+state ChestBlock HORIZONTAL_FACING CHEST_TYPE WATERLOGGED
+state ChiseledBookShelfBlock HORIZONTAL_FACING
+state ChorusFlowerBlock AGE_5
+state ChorusPlantBlock NORTH EAST SOUTH WEST UP DOWN
+state CocoaBlock HORIZONTAL_FACING AGE_2
+state CommandBlock FACING CONDITIONAL
+state ComparatorBlock HORIZONTAL_FACING MODE_COMPARATOR POWERED
+state ComposterBlock LEVEL_COMPOSTER
+state ConduitBlock WATERLOGGED
+state CopperBulbBlock LIT POWERED
+state CrafterBlock ORIENTATION TRIGGERED CRAFTING
+state CropBlock AGE_7
+state DaylightDetectorBlock POWER INVERTED
+state DecoratedPotBlock HORIZONTAL_FACING WATERLOGGED CRACKED
+state DetectorRailBlock RAIL_SHAPE_STRAIGHT POWERED WATERLOGGED
+state DispenserBlock FACING TRIGGERED
+state DoorBlock DOUBLE_BLOCK_HALF HORIZONTAL_FACING OPEN DOOR_HINGE POWERED
+state DoublePlantBlock DOUBLE_BLOCK_HALF
+state EndPortalFrameBlock HORIZONTAL_FACING EYE
+state EndRodBlock FACING
+state EnderChestBlock HORIZONTAL_FACING WATERLOGGED
+state FarmBlock MOISTURE
+state FenceBlock NORTH EAST WEST SOUTH WATERLOGGED
+state FenceGateBlock HORIZONTAL_FACING OPEN POWERED IN_WALL
+state FireBlock AGE_15 NORTH EAST SOUTH WEST UP
+state FrostedIceBlock AGE_3
+state GlazedTerracottaBlock HORIZONTAL_FACING
+state GlowLichenBlock + WATERLOGGED
+state GrindstoneBlock HORIZONTAL_FACING ATTACH_FACE
+state GrowingPlantHeadBlock AGE_25
+state HangingRootsBlock WATERLOGGED
+state HeavyCoreBlock WATERLOGGED
+state HopperBlock FACING_HOPPER ENABLED
+state HugeMushroomBlock UP DOWN NORTH EAST SOUTH WEST
+state InfestedRotatedPillarBlock AXIS
+state IronBarsBlock NORTH EAST WEST SOUTH WATERLOGGED
+state JigsawBlock ORIENTATION
+state JukeboxBlock HAS_RECORD
+state LadderBlock HORIZONTAL_FACING WATERLOGGED
+state LanternBlock HANGING WATERLOGGED
+state LayeredCauldronBlock LEVEL_CAULDRON
+state LeavesBlock DISTANCE PERSISTENT WATERLOGGED
+state LecternBlock HORIZONTAL_FACING POWERED HAS_BOOK
+state LeverBlock ATTACH_FACE HORIZONTAL_FACING POWERED
+state LightBlock LEVEL WATERLOGGED
+state LightningRodBlock FACING POWERED WATERLOGGED
+state LiquidBlock LEVEL
+state LoomBlock HORIZONTAL_FACING
+state MangrovePropaguleBlock STAGE AGE_4 WATERLOGGED HANGING
+state MangroveRootsBlock WATERLOGGED
+state MovingPistonBlock FACING PISTON_TYPE
+state MultifaceBlock 
+state NetherPortalBlock HORIZONTAL_AXIS
+state NetherWartBlock AGE_3
+state NoteBlock NOTEBLOCK_INSTRUMENT POWERED NOTE
+state ObserverBlock FACING POWERED
+state PinkPetalsBlock HORIZONTAL_FACING FLOWER_AMOUNT
+state PistonBaseBlock FACING EXTENDED
+state PistonHeadBlock FACING PISTON_TYPE SHORT
+state PitcherCropBlock + AGE_4
+state PointedDripstoneBlock VERTICAL_DIRECTION DRIPSTONE_THICKNESS WATERLOGGED
+state PoweredRailBlock RAIL_SHAPE_STRAIGHT POWERED WATERLOGGED
+state PressurePlateBlock POWERED
+state RailBlock RAIL_SHAPE WATERLOGGED
+state RedStoneOreBlock LIT
+state RedStoneWireBlock NORTH_REDSTONE EAST_REDSTONE SOUTH_REDSTONE WEST_REDSTONE POWER
+state RedstoneLampBlock LIT
+state RedstoneTorchBlock LIT
+state RedstoneWallTorchBlock HORIZONTAL_FACING LIT
+state RepeaterBlock HORIZONTAL_FACING DELAY LOCKED POWERED
+state RespawnAnchorBlock RESPAWN_ANCHOR_CHARGES
+state RotatedPillarBlock AXIS
+state SaplingBlock STAGE
+state ScaffoldingBlock STABILITY_DISTANCE WATERLOGGED BOTTOM
+state SculkCatalystBlock BLOOM
+state SculkSensorBlock SCULK_SENSOR_PHASE POWER WATERLOGGED
+state SculkShriekerBlock SHRIEKING WATERLOGGED CAN_SUMMON
+state SculkVeinBlock + WATERLOGGED
+state SeaPickleBlock PICKLES WATERLOGGED
+state ShulkerBoxBlock FACING
+state SkullBlock + ROTATION_16
+state SlabBlock SLAB_TYPE WATERLOGGED
+state SmallDripleafBlock DOUBLE_BLOCK_HALF WATERLOGGED HORIZONTAL_FACING
+state SnifferEggBlock HATCH
+state SnowLayerBlock LAYERS
+state SnowyDirtBlock SNOWY
+state StairBlock HORIZONTAL_FACING HALF STAIRS_SHAPE WATERLOGGED
+state StandingSignBlock ROTATION_16 WATERLOGGED
+state StemBlock AGE_7
+state StonecutterBlock HORIZONTAL_FACING
+state StructureBlock STRUCTUREBLOCK_MODE
+state SugarCaneBlock AGE_15
+state SweetBerryBushBlock AGE_3
+state TargetBlock POWER
+state TntBlock UNSTABLE
+state TorchflowerCropBlock AGE_1
+state TrapDoorBlock HORIZONTAL_FACING OPEN HALF POWERED WATERLOGGED
+state TrialSpawnerBlock TRIAL_SPAWNER_STATE OMINOUS
+state TripWireBlock POWERED ATTACHED DISARMED NORTH EAST WEST SOUTH
+state TripWireHookBlock HORIZONTAL_FACING POWERED ATTACHED
+state TurtleEggBlock HATCH EGGS
+state VaultBlock HORIZONTAL_FACING VAULT_STATE OMINOUS
+state VineBlock UP NORTH EAST SOUTH WEST
+state WallBannerBlock HORIZONTAL_FACING
+state WallBlock UP NORTH_WALL EAST_WALL WEST_WALL SOUTH_WALL WATERLOGGED
+state WallHangingSignBlock HORIZONTAL_FACING WATERLOGGED
+state WallSignBlock HORIZONTAL_FACING WATERLOGGED
+state WallSkullBlock + HORIZONTAL_FACING
+state WallTorchBlock HORIZONTAL_FACING
+state WaterloggedTransparentBlock WATERLOGGED
+state WeightedPressurePlateBlock POWER

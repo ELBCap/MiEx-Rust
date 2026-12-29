@@ -1,0 +1,55 @@
+{
+    "blocks": [ "minecraft:decorated_pot" ],
+    "defaultTexture": "minecraft:entity/decorated_pot/decorated_pot_side",
+    "handler": {
+        "variables": [
+            "rotY = 0",
+            "rotY = thisBlock.state.facing == 'east' ? 90.0 : rotY",
+            "rotY = thisBlock.state.facing == 'south' ? 180.0 : rotY",
+            "rotY = thisBlock.state.facing == 'west' ? 270.0 : rotY",
+            "sherds = thisBlock.state.sherds",
+            "back = sherds != null ? (sherds.length() > 0 ? sherds[0] : '') : ''",
+            "back = back.endsWith('_pottery_sherd') ? back.replace(':', ':entity/decorated_pot/').replace('_sherd', '_pattern') : 'minecraft:entity/decorated_pot/decorated_pot_side'",
+            "left = sherds != null ? (sherds.length() > 1 ? sherds[1] : '') : ''",
+            "left = left.endsWith('_pottery_sherd') ? left.replace(':', ':entity/decorated_pot/').replace('_sherd', '_pattern') : 'minecraft:entity/decorated_pot/decorated_pot_side'",
+            "right = sherds != null ? (sherds.length() > 2 ? sherds[2] : '') : ''",
+            "right = right.endsWith('_pottery_sherd') ? right.replace(':', ':entity/decorated_pot/').replace('_sherd', '_pattern') : 'minecraft:entity/decorated_pot/decorated_pot_side'",
+            "front = sherds != null ? (sherds.length() > 3 ? sherds[3] : '') : ''",
+            "front = front.endsWith('_pottery_sherd') ? front.replace(':', ':entity/decorated_pot/').replace('_sherd', '_pattern') : 'minecraft:entity/decorated_pot/decorated_pot_side'"
+        ],
+        "textures": {
+            "texture": "'minecraft:entity/decorated_pot/decorated_pot_base'",
+            "back": "back",
+            "left": "left",
+            "right": "right",
+            "front": "front"
+        },
+        "transform": { "rotate": [ 0, "rotY", 0 ] },
+        "elements": [
+            {
+                "from": [ 4.1, 17.1, 4.1 ],
+                "to": [ 11.9, 19.9, 11.9 ],
+                "entityUVs": [ 0, 0, 16, 5.5 ],
+                "texture": "'#texture'"
+            },
+            {
+                "from": [ 4.8, 15.8, 4.8 ],
+                "to": [ 11.2, 17.2, 11.2 ],
+                "entityUVs": [ 0, 2.5, 12, 6 ],
+                "texture": "'#texture'"
+            },
+            {
+                "from": [ 1, 0, 1 ],
+                "to": [ 15, 16, 15 ],
+                "faces": {
+                    "up": { "uv": [ 7, 13.5, 14, 6.5 ], "texture": "'#texture'" },
+                    "down": { "uv": [ 0, 6.5, 7, 13.5 ], "texture": "'#texture'" },
+                    "north": { "uv": [ 1, 0, 15, 16 ], "texture": "'#back'" },
+                    "west": { "uv": [ 1, 0, 15, 16 ], "texture": "'#left'" },
+                    "east": { "uv": [ 1, 0, 15, 16 ], "texture": "'#right'" },
+                    "south": { "uv": [ 1, 0, 15, 16 ], "texture": "'#front'" }
+                }
+            }
+        ]
+    }
+}

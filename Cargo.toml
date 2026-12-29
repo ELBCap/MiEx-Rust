@@ -1,0 +1,61 @@
+[package]
+name = "miex"
+version = "2.0.0"
+edition = "2021"
+rust-version = "1.95"
+description = "Optimized Rust port of MiEx (Minecraft and Hytale world exporter to USD)"
+license = "BSD-3-Clause"
+repository = "https://github.com/ELBCap/MiEx-Rust"
+readme = "README.md"
+keywords = ["minecraft", "hytale", "usd", "exporter", "miex"]
+categories = ["command-line-utilities", "graphics", "rendering"]
+
+[lib]
+name = "miex"
+path = "src/lib.rs"
+
+[[bin]]
+name = "miex"
+path = "src/main.rs"
+
+[[bin]]
+name = "miex-cli"
+path = "src/bin/miex_cli.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order", "arbitrary_precision"] }
+indexmap = "2"
+rustc-hash = "2"
+parking_lot = "0.12"
+rayon = "1"
+boxcar = "0.2"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+lz4_flex = { version = "0.11", default-features = false, features = ["std", "safe-decode", "safe-encode"] }
+zstd = "0.13"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tga", "exr"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+ureq = { version = "2", features = ["json"] }
+mimalloc = { version = "0.1", default-features = false }
+smallvec = { version = "1", features = ["union", "const_generics"] }
+include_dir = "0.7"
+eframe = { version = "0.38", default-features = false, features = ["glow", "wayland", "x11"] }
+rfd = "0.18"
+thread-priority = "3"
+sha1_smol = "1.0.1"
+
+[profile.dev]
+debug = "line-tables-only"
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 8
+panic = "unwind"
+strip = true
+
+[dev-dependencies]
+egui_kittest = { version = "0.38.1", features = ["eframe", "wgpu", "snapshot"] }

@@ -1,0 +1,120 @@
+{
+    "blocks": [ "minecraft:piglin_head", "minecraft:piglin_wall_head" ],
+    "defaultTexture": "minecraft:entity/piglin/piglin",
+    "handler": {
+        "variables": [
+            "isWall = thisBlock.name.contains('_wall_')",
+            "rotY = 0",
+            "rotY = thisBlock.state.facing == 'north' ? 180.0 : rotY",
+            "rotY = thisBlock.state.facing == 'east' ? 270.0 : rotY",
+            "rotY = thisBlock.state.facing == 'west' ? 90.0 : rotY",
+            "rotY = thisBlock.state.rotation != null ? (22.5 * thisBlock.state.rotation + 180.0) : rotY",
+            "rotY = rotY >= 360.0 ? (rotY - 360.0) : rotY"
+        ],
+        "textures": { "texture": "'minecraft:entity/piglin/piglin'" },
+        "transform": [
+            { "translate": [ "0", "isWall ? 4 : 0", "isWall ? -4 : 0" ] },
+            { "rotate": [ 0, "rotY", 0 ] }
+        ],
+        "children": [
+            {
+                "elements": [
+                    {
+                        "from": [ 3, 0, 4 ],
+                        "to": [ 13, 8, 12 ],
+                        "entityUVs": [ 0, 0, 9, 4 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 4.5, 2, 7, 0 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    },
+                    {
+                        "from": [ 6, 0, 12 ],
+                        "to": [ 10, 4, 13 ],
+                        "entityUVs": [ 7.75, 0.25, 10.25, 1.5 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 9, 0.5, 10, 0.25 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    },
+                    {
+                        "from": [ 10, 0, 12 ],
+                        "to": [ 11, 2, 13 ],
+                        "entityUVs": [ 0.5, 1, 1.5, 1.75 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 1, 1.25, 1.25, 1 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    },
+                    {
+                        "from": [ 5, 0, 12 ],
+                        "to": [ 6, 2, 13 ],
+                        "entityUVs": [ 0.5, 0, 1.5, 0.75 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 1, 0.25, 1.25, 0 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    }
+                ]
+            },
+            {
+                "transform": { "rotate": [ 0, 0, 40.107 ], "pivot": [ 12.5, 6, 8 ] },
+                "elements": [
+                    {
+                        "from": [ 12.5, 1, 6 ],
+                        "to": [ 13.5, 6, 10 ],
+                        "entityUVs": [ 12.75, 1.5, 15.25, 3.75 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 14, 2.5, 14.25, 1.5 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    }
+                ]
+            },
+            {
+                "transform": { "rotate": [ 0, 0, -40.107 ], "pivot": [ 3.5, 6, 8 ] },
+                "elements": [
+                    {
+                        "from": [ 2.5, 1, 6 ],
+                        "to": [ 3.5, 6, 10 ],
+                        "entityUVs": [ 9.75, 1.5, 12.25, 3.75 ],
+                        "texture": "'#texture'",
+                        "faces": {
+                            "up": {},
+                            "down": { "uv": [ 11, 2.5, 11.25, 1.5 ] },
+                            "north": {},
+                            "south": {},
+                            "west": {},
+                            "east": {}
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
